@@ -187,7 +187,7 @@ SFX D   sel   lar         ssel
 SFX D   el    lar         [^s]sel
 SFX D   tel   lar         ttel
 SFX D   el    lar         [^t]tel
-SFX D   ar    rar         [^fmk]er
+SFX D   er    rar         [^fmk]er
 SFX D   er    rar         ker
 SFX D   0     ar          [^aeouø]m
 SFX D   0     mar         dlem
